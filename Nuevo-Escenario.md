@@ -17,7 +17,7 @@ La respuesta correcta es eficiencia, repetibilidad y calidad
 
 Campo de Scrum: entorno de trabajo donde un ______ equipo _______________ , comparte un ambiente, que trabaja ________ desde el principio hasta el final.
 
-Las respuestas correctas son: único, multidiciplinario, conjuntamente
+Las respuestas correctas son: único, multidisciplinario, conjuntamente
 
 #### Las diferencias de liderazo entre unas empresas y otras (seleccionar la verdadera, más de una):
 
