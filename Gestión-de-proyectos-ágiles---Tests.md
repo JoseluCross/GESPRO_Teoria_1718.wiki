@@ -1,7 +1,10 @@
 1- Elige la definición correcta para cada descripción.
 -  Es el modelo de implementación de patrones ágiles para desarrollo de software, diseñado por Jim Highsmith, que materializa las fases de la gestión ágil de la siguiente forma: especulación, colaboración y aprendizaje.
-[**ASD **- AUP]
+La respuesta correcta es:
+[**ASD**- AUP]
+
 -  Es una versión simplificada de Rational Unified Process, desarrollada por Scott Amber. Divide el ciclo de desarrollo en 4 fases: inicio, elaboración, construcción y transición.
+La respuesta correcta es:
 [ASD- **AUP**]
 
 
