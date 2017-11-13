@@ -8,4 +8,5 @@ Eduardo | José Miguel
 José Luis | Marina
 Marina | Diego
 
-
+**¡¡RECORDATORIO!!**
+**CADA MIEMBRO DEL EQUIPO DEBE LEER EL TEM A COMPLETO , NO SOLO LA PARTE ASIGNADA**
