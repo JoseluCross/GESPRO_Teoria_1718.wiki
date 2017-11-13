@@ -1,3 +1,5 @@
+Organización diaria de asignación de trabajo:
+
 Organiza | Escribir Wiki
 ---------|--------------
 José Miguel | José Luis
