@@ -2,10 +2,10 @@
 ### Pregunta: 
 **Completa según corresponda las siguientes definiciones**
 Seleccione según cumpla con su definición:
-* [**Equipo de trabajo**, grupo de trabajo] Todos conocen y comprenden la visión del dueño del producto 
-* [Equipo de trabajo, **grupo de trabajo**] Cada miembro responde únicamente a su trabajo
-* [Equipo de trabajo, **grupo de trabajo**] Existe un gestor que delimita las tareas a realizar por cada miembro del mismo
-* [**Equipo de trabajo**, grupo de trabajo] Se respetan las opiniones y aportaciones de todos
+* [**Equipo de trabajo** - grupo de trabajo] Todos conocen y comprenden la visión del dueño del producto 
+* [Equipo de trabajo - **grupo de trabajo**] Cada miembro responde únicamente a su trabajo
+* [Equipo de trabajo - **grupo de trabajo**] Existe un gestor que delimita las tareas a realizar por cada miembro del mismo
+* [**Equipo de trabajo** - grupo de trabajo] Se respetan las opiniones y aportaciones de todos
 
 ## Pregunta 2 (Tipo): (Seleccione una o varias)
 ### Pregunta:
