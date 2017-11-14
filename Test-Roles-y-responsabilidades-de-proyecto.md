@@ -25,9 +25,9 @@ La tercera opción es falsa ya que el propietario del producto ha de conocer el 
 ### Pregunta: 
 **Según la asignación de roles de la visión cerrada del Scrum, completa con sus correspondientes responsables:**
 
-[**Scrum Master** - Product Owner - Equipo]: Garantía de funcionamiento de Scrum.
-[Scrum Master - **Product Owner** - Equipo]: Garantía de gestión de producto.
-[Scrum Master - Product Owner - **Equipo**]: Auto-organización.
+* [**Scrum Master** - Product Owner - Equipo]: Garantía de funcionamiento de Scrum.
+* [Scrum Master - **Product Owner** - Equipo]: Garantía de gestión de producto.
+* [Scrum Master - Product Owner - **Equipo**]: Auto-organización.
 
 ### Explicación:
 Tanto si en la implantación de agilidad en la organización, las responsabilidades necesarias se asignan a roles de la estructura de la empresa, o se crean nuevos roles. Lo relevante es que las personas que los desempeñan tengan la experiencia (Product owner o Scrum Master) y conocimiento profesional necesario.
