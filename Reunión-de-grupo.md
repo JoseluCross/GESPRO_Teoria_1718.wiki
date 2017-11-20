@@ -15,3 +15,12 @@ Marina | Diego | Roles y responsabilidades de proyecto
 Problemas surgidos:
 * Perdimos tiempo planificando los roles del día. Solucionamos el problema creando la tabla de esta página.
 * A la hora de comunicar la respuesta, perdíamos mucho tiempo en la re-escritura. Solucionamos el problema haciendo que cada miembro escriba un documento con la pregunta y compartiéndolo.
+
+***
+
+**Comentario del super super equipo 5**  
+
+Vemos que habéis seguido los pasos de [esta página](https://guides.github.com/features/mastering-markdown/)
+Nos parece que esta organización está **muy bien pensada** ya que no perdéis tiempo cada día en eso.
+El problema es el **tiempo que perdéis** dejándolo todo tan bonito, no hace falta tanta tabla ni tanta **negrita**. Menos florituras. Quizás sería más eficiente y más rápido poner más texto plano.
+Aún así muy buena wiki.<3
