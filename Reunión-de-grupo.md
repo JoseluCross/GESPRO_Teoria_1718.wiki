@@ -18,9 +18,9 @@ Problemas surgidos:
 
 ***
 
-**Comentario del super super equipo 5**  
+**Comentario del súper súper equipo 5**  
 
-Vemos que habéis seguido los pasos de [esta página](https://guides.github.com/features/mastering-markdown/)
-Nos parece que esta organización está **muy bien pensada** ya que no perdéis tiempo cada día en eso.
-El problema es el **tiempo que perdéis** dejándolo todo tan bonito, no hace falta tanta tabla ni tanta **negrita**. Menos florituras. Quizás sería más eficiente y más rápido poner más texto plano.
+Vemos que habéis seguido los pasos de [esta página](https://guides.github.com/features/mastering-markdown/)  
+Nos parece que esta organización está **muy bien pensada** ya que no perdéis tiempo cada día en eso.  
+El problema es el **tiempo que perdéis** dejándolo todo tan bonito, no hace falta tanta tabla ni tanta **negrita**. Menos florituras. Quizás sería más eficiente y más rápido poner más texto plano.  
 Aún así muy buena wiki.<3
