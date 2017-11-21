@@ -2,8 +2,8 @@ Organización diaria de asignación de trabajo:
 
 Organiza | Escribir Wiki | Tema
 ---------|--------------|------
-**José Miguel** | **José Luis** | **Nuevo Escenario**
-Diego | Eduardo | Gestión de proyectos agiles
+José Miguel | José Luis | Nuevo Escenario, Los elementos del SCRUM 
+**Diego** | **Eduardo** | **Gestión de proyectos ágiles**
 Eduardo | José Miguel | Introducción al modelo SCRUM para desarrollo Software
 José Luis | Marina | Solución a Problemas 1
 Marina | Diego | Roles y responsabilidades de proyecto
