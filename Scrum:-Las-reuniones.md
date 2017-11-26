@@ -1,11 +1,11 @@
 ## Pregunta 1 (Tipo): (Rellenar las casillas)
-## Pregunta: 
+### Pregunta: 
 ¿A qué elementos de la Revisión del Sprint pertenecen? Seleccione la correcta para cada uno:
 * [ Pre-condición - Entrada - Resultado ] Se ha concluido el sprint.
 * [ Pre-condición - Entrada - Resultado ] Incremento terminado.
 * [ Pre-condición - Entrada - Resultado ] Feedback para el propietario del producto y para el Scrum Manager.
 
-###Explicación: 
+### Explicación: 
 La revisión del sprint es una reunión de carácter informal, que no dura más de 4 horas, en la que el equipo responsable del proyecto, el Scrum Manager, el cliente, etcétera se reúnen para contemplar la construcción del proyecto después de un sprint. Se ha de concluir el sprint para tener listo un incremento, funcional, que poder mostrar al cliente.
 
 ## Pregunta 2 (Tipo): (Seleccione una o varias)
