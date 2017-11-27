@@ -5,6 +5,6 @@ Fases del Ciclo de Desarrollo Ágil|Reuniones SCRUM|Elementos de Entrada a la re
 Concepto|Planificación del Sprint|Pila de Producto|Pila de Producto
 Especulación|-|-|Duración del Sprint
 Exploración|-|Circunstancias del cliente y escenario|d
-Revisión|Seguimiento del Sprint|Producto desarrollado hasta la fecha|d
+Revisión|Seguimiento del Sprint|Producto desarrollado hasta la fecha|Feedback
 Cierre|Revisión del Sprint|-|d
  
