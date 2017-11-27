@@ -1,0 +1,10 @@
+Marco Teórico y Metodología SCRUM
+
+Fases del Ciclo de Desarrollo Ágil|Reuniones SCRUM|Elementos de Entrada a la reunión|Elementos de Salida de la Reunión
+--|--|--|--
+Concepto|Planificación del Sprint|Pila de Producto|Pila de Producto
+Especulación|-|-|Duración del Sprint
+Exploración|-|Circunstancias del cliente y escenario|d
+Revisión|Seguimiento del Sprint|Producto desarrollado hasta la fecha|d
+Cierre|Revisión del Sprint|-|d
+ 
