@@ -26,4 +26,4 @@ En el último Sprint, hemos debido acumular una gran cantidad de tareas, debido 
 
 ![Velocity tracking](https://raw.githubusercontent.com/JoseluCross/GESPRO_Teoria_1718/master/Velocity%20tracking.png)
 
-La desviación típica es muy grande por lo que deducimos que hemos repartido de una manera poco equitativa.
+La desviación típica(84) es muy grande por lo que deducimos que hemos repartido de una manera poco equitativa.
