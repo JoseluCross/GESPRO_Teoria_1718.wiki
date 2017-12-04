@@ -20,7 +20,7 @@ En el segundo Sprint ha sido mejor planeado, como se puede ver en la imagen, se 
 
 ![Sprint 2](https://raw.githubusercontent.com/JoseluCross/GESPRO_Teoria_1718/master/Sprint%202.png)
 
-En el último Sprint, hemos debido acumular una gran cantidad de tareas, debido al problema surgido durante la primera semana. Se observa el gran cumulo de tareas surgido de la mala organización del Sprint 0. En este Sprint el tiempo ha sido un punto determinante.
+En el último Sprint, hemos debido acumular una gran cantidad de tareas, debido al problema surgido durante la primera semana. Se observa el gran cúmulo de tareas surgido de la mala organización del Sprint 0. En este Sprint el tiempo ha sido un punto determinante.
 
 # Velocity tracking
 
